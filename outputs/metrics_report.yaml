@@ -1,0 +1,7 @@
+clip_personalized: 0.32816387848420575
+identity_cosine: 0.5385059795596383
+quality_metric: tenengrad_higher_better
+quality_personalized: 0.0020250030846165664
+clip_gender_base: 0.3077288170655568
+clip_gender_personalized: 0.3263063430786133
+clip_gender_delta: 0.018577526013056456
